@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:26",
+  "lastUpdated": "2026-12-01T11:24",
   "totalCards": 273,
   "totalValue": 16378.0,
   "cards": [
@@ -452,8 +452,8 @@
     {
       "id": "0727",
       "name": "Chikorita",
-      "set": "RC1/RC32",
-      "number": "Generations: Radiant Collection",
+      "set": "Generations: Radiant Collection",
+      "number": "",
       "condition": "Light Played",
       "price": 17.0,
       "quantity": 1,
@@ -472,8 +472,8 @@
     {
       "id": "0725",
       "name": "Cinccino",
-      "set": "RC19/RC25",
-      "number": "Legendary Treasures Radiant Collection",
+      "set": "Legendary Treasures: Radiant Collection",
+      "number": "",
       "condition": "Light Played",
       "price": 19.0,
       "quantity": 1,
@@ -494,8 +494,8 @@
     {
       "id": "0708",
       "name": "Raichu",
-      "set": "RC9/RC32",
-      "number": "Generations: Radiant Collection",
+      "set": "Generations: Radiant Collection",
+      "number": "",
       "condition": "Light Played",
       "price": 20.0,
       "quantity": 1,
