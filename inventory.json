@@ -1,8 +1,38 @@
 {
-  "lastUpdated": "2026-12-06T00:41",
-  "totalCards": 277,
-  "totalValue": 16288.0,
+  "lastUpdated": "2026-12-06T19:04",
+  "totalCards": 276,
+  "totalValue": 16245.0,
   "cards": [
+    {
+      "id": "0414",
+      "name": "Vaporeon",
+      "set": "POP Series 3",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 29.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-06",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
+    {
+      "id": "0413",
+      "name": "Flareon",
+      "set": "POP Series 3",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 32.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-06",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
     {
       "id": "0245",
       "name": "Blaine's Typhlosion",
@@ -19,6 +49,21 @@
       "listingUrl": ""
     },
     {
+      "id": "0210",
+      "name": "Pichu",
+      "set": "burger king promos",
+      "number": "45/106 [Platinum]",
+      "condition": "Near Mint",
+      "price": 52.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-06",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
+    {
       "id": "0240",
       "name": "Janine's Shuckle",
       "set": "",
@@ -29,6 +74,21 @@
       "image": "images/0240.jpg",
       "imageFull": "images/full/0240.jpg",
       "dateAdded": "2026-11-28",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
+    {
+      "id": "0279",
+      "name": "Erika's Jumpluff",
+      "set": "pokemon vs",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 56.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-06",
       "notes": "",
       "tags": [],
       "listingUrl": ""
@@ -119,21 +179,6 @@
       "image": "images/0381.jpg",
       "imageFull": "images/full/0381.jpg",
       "dateAdded": "2026-12-03",
-      "notes": "",
-      "tags": [],
-      "listingUrl": ""
-    },
-    {
-      "id": "0269",
-      "name": "Pokemon Fan Club (Full Art)",
-      "set": "sm ultra prism",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 48.0,
-      "quantity": 1,
-      "image": "images/0269.jpg",
-      "imageFull": "images/full/0269.jpg",
-      "dateAdded": "2026-12-02",
       "notes": "",
       "tags": [],
       "listingUrl": ""
@@ -454,21 +499,6 @@
       "listingUrl": ""
     },
     {
-      "id": "0248",
-      "name": "Pachirisu",
-      "set": "pop series 9",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 10.0,
-      "quantity": 1,
-      "image": "images/0248.jpg",
-      "imageFull": "images/full/0248.jpg",
-      "dateAdded": "2026-11-23",
-      "notes": "",
-      "tags": [],
-      "listingUrl": ""
-    },
-    {
       "id": "0226",
       "name": "Meganium (Prime)",
       "set": "HeartGold SoulSilver",
@@ -726,19 +756,27 @@
       "listingUrl": ""
     },
     {
-      "id": "0231",
+      "id": "0415",
       "name": "Minun",
       "set": "Supreme Victors",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 33.0,
       "quantity": 1,
-      "image": "images/0231.jpg",
-      "imageFull": "images/full/0231.jpg",
-      "dateAdded": "2026-12-04",
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-06",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "71",
+        "Cute",
+        "Clay",
+        "Yuka Morii",
+        "Nature",
+        "Floral",
+        "Flowers"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjEyMTQ0MDgxOA=="
     },
     {
       "id": "0355",
@@ -753,7 +791,7 @@
       "dateAdded": "2026-08-02",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjExNDU3MjE1OQ=="
     },
     {
       "id": "0421",
@@ -2708,26 +2746,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY3MjMxNjg3OQ=="
     },
     {
-      "id": "0367",
-      "name": "Psyduck",
-      "set": "Neo Destiny",
-      "number": "",
-      "condition": "Light Played",
-      "price": 24.0,
-      "quantity": 1,
-      "image": "images/0367.jpg",
-      "imageFull": "images/full/0367.jpg",
-      "dateAdded": "2026-12-03",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Yuka Morii",
-        "Vintage",
-        "Clay"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2OTAyMDM5MQ=="
-    },
-    {
       "id": "0263",
       "name": "M Sharpedo EX",
       "set": "Alternate Art Promos",
@@ -3481,27 +3499,6 @@
         "Abstract"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDQ5Ng=="
-    },
-    {
-      "id": "0203",
-      "name": "Psyduck",
-      "set": "WoTC Promo",
-      "number": "",
-      "condition": "Light Played",
-      "price": 88.0,
-      "quantity": 1,
-      "image": "images/0203.jpg",
-      "imageFull": "images/full/0203.jpg",
-      "dateAdded": "2026-10-30",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Psyduck Pond",
-        "Cute",
-        "WoTC",
-        "Vintage"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDQ3OQ=="
     },
     {
       "id": "0222",
@@ -4545,32 +4542,6 @@
         "Nature"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTkxMDgzMTc0"
-    },
-    {
-      "id": "0920",
-      "name": "Ash's Pikachu",
-      "set": "SM Promos",
-      "number": "SM108",
-      "condition": "New",
-      "price": 42.0,
-      "quantity": 1,
-      "image": "images/0920.jpg",
-      "imageFull": "images/full/0920.jpg",
-      "dateAdded": "2026-11-17",
-      "notes": "",
-      "tags": [
-        "Sealed",
-        "Promo",
-        "Cute",
-        "I Choose You Pikachu",
-        "I Choose You!",
-        "Pokemon The Movie",
-        "Sun and Moon Promos",
-        "Sun & Moon Promos",
-        "Stamped",
-        "Stamp"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTg0NjMxMjg5"
     },
     {
       "id": "0498",
