@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "whatnotUrl": "https://www.whatnot.com/user/sukrill",
   "showsUrl": "https://www.whatnot.com/user/sukrill/shows",
   "stats": {
@@ -11,40 +11,46 @@
   },
   "shows": [
     {
-      "title": "✨ SYLVEON EX RADIANT COLLECTION & MORE ✨",
-      "dateText": "Sat, Nov 14, 8:00 PM",
-      "href": "https://www.whatnot.com/live/a2400314-397e-486c-a7ba-2d3e788591fc",
-      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F158a64d2-1609-4b63-a6b7-1f5269f5b28f.jpg"
+      "title": "🧚‍♀️✨ MASSIVE FAIRY SHOW & MORE ✨🧚‍♀️",
+      "dateText": "Thu 9:00 PM",
+      "href": "https://www.whatnot.com/live/c9cf1dcb-a893-4891-8d08-c84836f127c6",
+      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F24c83c3b-ac2a-4c09-bf05-278b704c7276.jpg"
     },
     {
-      "title": "‼ E-Readers w/Bulbasaur ‼",
-      "dateText": "Sun, Nov 15, 9:00 PM",
-      "href": "https://www.whatnot.com/live/fd5f230d-c5eb-432a-9718-6e9798940232",
-      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F5546f85e-a695-4d49-aa7c-ce0bb9d656e0.jpg"
+      "title": "✨ 1ST EDITION VINTAGE & MORE ✨",
+      "dateText": "Fri 9:00 PM",
+      "href": "https://www.whatnot.com/live/bf289600-38e7-4809-96bd-2d0e7a6ce0b0",
+      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F04ff2c50-e7f9-4be2-971d-2d3d19336de3.jpg"
+    },
+    {
+      "title": "✨ BIG PIKACHU'S FROM RADIANT COLLECTION & MORE ✨",
+      "dateText": "Sat 9:00 PM",
+      "href": "https://www.whatnot.com/live/0b5e1372-9e80-469f-8c71-89599dab8de6",
+      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F18455eed-22ad-4ebc-a776-beda8b7ecc1d.jpg"
+    },
+    {
+      "title": "‼ E-READERS ‼ Skyridge, Aquapolis & MORE ‼",
+      "dateText": "Sun 9:00 PM",
+      "href": "https://www.whatnot.com/live/7d3b2805-2061-4d34-b32f-7f05e39a7c8c",
+      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2Fe74748a6-30c3-42e4-a8f6-4ac9aaf528b8.jpg"
+    },
+    {
+      "title": "✨ TONS OF BABY SHINYS & MORE!! ✨",
+      "dateText": "Fri, Dec 18, 9:00 PM",
+      "href": "https://www.whatnot.com/live/30cde327-822f-45ee-b8bf-16ef3b217466",
+      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2Feb965a43-bab7-4603-bd1e-a95861bf2eb8.jpg"
     },
     {
       "title": "✨ EMOLGA RADIANT COLLECTION & MORE ✨",
-      "dateText": "Sat, Nov 21, 8:00 PM",
-      "href": "https://www.whatnot.com/live/40089a6b-a418-41ff-b1e1-eff312022c74",
+      "dateText": "Sat, Dec 19, 9:00 PM",
+      "href": "https://www.whatnot.com/live/d2e72fd2-fc78-4e8f-930a-7001c17c6185",
       "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2Fca3f776c-350b-47d1-b9c6-36ac1a9d9451.jpg"
     },
     {
-      "title": "‼ E-Readers w/Pikachu and Marill ‼",
-      "dateText": "Sun, Nov 22, 9:00 PM",
-      "href": "https://www.whatnot.com/live/ffceda6b-0df2-4200-8938-8b6634d903fa",
-      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F5546f85e-a695-4d49-aa7c-ce0bb9d656e0.jpg"
-    },
-    {
-      "title": "✨ ENTIRE RADIANT COLLECTION & MORE ✨",
-      "dateText": "Sat, Nov 28, 8:00 PM",
-      "href": "https://www.whatnot.com/live/6a7d060d-6123-49ce-bb60-aea76f80b76f",
-      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2Fcc2940e5-c2b2-4f5a-a0fe-7420f4143483.jpg"
-    },
-    {
-      "title": "‼ E-Readers Skyridge, Aquapolis & MORE ‼",
-      "dateText": "Sun, Nov 29, 9:00 PM",
-      "href": "https://www.whatnot.com/live/96cc3371-860d-4d47-93f7-3db7acf10860",
-      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F5546f85e-a695-4d49-aa7c-ce0bb9d656e0.jpg"
+      "title": "‼ E-READERS ‼ Skyridge, Aquapolis & MORE ‼",
+      "dateText": "Sun, Dec 20, 9:00 PM",
+      "href": "https://www.whatnot.com/live/e468b0d8-8d27-40c6-a053-228953eef574",
+      "img": "https://images.whatnot.com/fit-in/3840x0/filters:format(webp)/livestream_thumbnails%2F9b91851d-c6b6-4e88-aabe-b91ab09e2759.jpg"
     },
     {
       "title": "‼️ BINDER BANGERS ‼️ REAL DATE TBD",
