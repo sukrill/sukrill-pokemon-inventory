@@ -1,8 +1,26 @@
 {
-  "lastUpdated": "2026-12-08T17:46",
-  "totalCards": 289,
-  "totalValue": 17445.0,
+  "lastUpdated": "2026-12-09T08:09",
+  "totalCards": 305,
+  "totalValue": 18489.0,
   "cards": [
+    {
+      "id": "0458",
+      "name": "Piplup",
+      "set": "POP Series 6",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 42.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Atsuko Nishida",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjczMTQ0MTA2Ng=="
+    },
     {
       "id": "0270",
       "name": "Venusaur & Snivy GX",
@@ -21,24 +39,19 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcyOTA4NDcwMA=="
     },
     {
-      "id": "0416",
-      "name": "Rocket's Snorlax",
-      "set": "Gym Heroes",
+      "id": "0423",
+      "name": "M Houndoom EX (Full Art)",
+      "set": "xy breakthrough",
       "number": "",
       "condition": "Light Played",
-      "price": 60.0,
+      "price": 63.0,
       "quantity": 1,
-      "image": "images/0416.jpg",
-      "imageFull": "images/full/0416.jpg",
+      "image": "",
+      "imageFull": "",
       "dateAdded": "2026-12-08",
       "notes": "",
-      "tags": [
-        "Cute",
-        "Sleeping",
-        "Team Rocket",
-        "Food"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2MTA5NTczMw=="
+      "tags": [],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcyOTA4Mjk4Mg=="
     },
     {
       "id": "0269",
@@ -112,6 +125,23 @@
         "VS Series"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNTAwNDg3MA=="
+    },
+    {
+      "id": "0430",
+      "name": "Reshiram (Full Art Promo)",
+      "set": "xy promos",
+      "number": "",
+      "condition": "Light Played",
+      "price": 52.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNDgyNzk0OQ=="
     },
     {
       "id": "0210",
@@ -969,6 +999,25 @@
         "Atsuko Nishida"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzODc4MA=="
+    },
+    {
+      "id": "0435",
+      "name": "Pachirisu",
+      "set": "majestic dawn",
+      "number": "",
+      "condition": "Light Played",
+      "price": 12.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [
+        "Tomokazu Komiya",
+        "Cute",
+        "Vintage"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzNjkzMQ=="
     },
     {
       "id": "0364",
@@ -3052,6 +3101,25 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY3MjMxNjg3OQ=="
     },
     {
+      "id": "0462",
+      "name": "Togepi",
+      "set": "Neo Destiny",
+      "number": "",
+      "condition": "Light Played",
+      "price": 42.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Yuka Morii",
+        "Vintage"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2OTAxNjU0NA=="
+    },
+    {
       "id": "0263",
       "name": "M Sharpedo EX",
       "set": "Alternate Art Promos",
@@ -3070,6 +3138,26 @@
         "Shark"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2OTAwMjg4Nw=="
+    },
+    {
+      "id": "0416",
+      "name": "Rocket's Snorlax",
+      "set": "Gym Heroes",
+      "number": "",
+      "condition": "Light Played",
+      "price": 60.0,
+      "quantity": 1,
+      "image": "images/0416.jpg",
+      "imageFull": "images/full/0416.jpg",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Sleeping",
+        "Team Rocket",
+        "Food"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2MTA5NTczMw=="
     },
     {
       "id": "0278",
@@ -3496,6 +3584,28 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTM1MjYwMjU4MA=="
     },
     {
+      "id": "0451",
+      "name": "Whitney's Wigglytuff",
+      "set": "Pokemon VS",
+      "number": "",
+      "condition": "Light Played",
+      "price": 80.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [
+        "Japanese Exclusive",
+        "VS Series",
+        "E Reader",
+        "Ereader",
+        "E-Reader",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI5MzgwNzQ3OQ=="
+    },
+    {
       "id": "0229",
       "name": "Minun",
       "set": "EX Hidden Legends",
@@ -3804,6 +3914,25 @@
         "Abstract"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDQ5Ng=="
+    },
+    {
+      "id": "0399",
+      "name": "Flareon V",
+      "set": "SWSH179",
+      "number": "",
+      "condition": "Light Played",
+      "price": 94.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Promo",
+        "Eeveelution",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDQ2Nw=="
     },
     {
       "id": "0222",
@@ -4220,6 +4349,25 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA4NjEzOTY4MA=="
     },
     {
+      "id": "0444",
+      "name": "Sylveon V (Full Art)",
+      "set": "SWSH07: Evolving Skies",
+      "number": "",
+      "condition": "Light Played",
+      "price": 49.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Eeveelution",
+        "Pink"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA4MTM4OTc1Ng=="
+    },
+    {
       "id": "0343",
       "name": "Rayquaza VMAX",
       "set": "SWSH07: Evolving Skies",
@@ -4449,6 +4597,24 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNTA2NQ=="
     },
     {
+      "id": "0367",
+      "name": "Sylveon GX",
+      "set": "Guardians Rising",
+      "number": "SM",
+      "condition": "Light Played",
+      "price": 28.0,
+      "quantity": 1,
+      "image": "images/0367.jpg",
+      "imageFull": "images/full/0367.jpg",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Eeveelution",
+        "Pink"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNTA1MA=="
+    },
+    {
       "id": "0258",
       "name": "Light Slowbro",
       "set": "Neo Destiny",
@@ -4545,6 +4711,28 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNDcwMQ=="
     },
     {
+      "id": "0433",
+      "name": "Charizard V",
+      "set": "SWSH260",
+      "number": "",
+      "condition": "Light Played",
+      "price": 52.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Promo",
+        "Sleeping",
+        "Nature",
+        "Cameo",
+        "Multiple Pokemon",
+        "Starter Pokemon"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNDYyMw=="
+    },
+    {
       "id": "0354",
       "name": "Simisear VSTAR",
       "set": "Crown Zenith: Galarian Gallery",
@@ -4605,6 +4793,26 @@
         "Eeveelution"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNDI5OQ=="
+    },
+    {
+      "id": "0439",
+      "name": "Manaphy",
+      "set": "xy promos",
+      "number": "",
+      "condition": "Light Played",
+      "price": 52.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Promo",
+        "Cute",
+        "Multiple Pokemon",
+        "Cameo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNDI5MQ=="
     },
     {
       "id": "0216",
@@ -4710,6 +4918,23 @@
         "Cameo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAwOTY3NTkwNg=="
+    },
+    {
+      "id": "0360",
+      "name": "Giratina EX (93 Full Art)",
+      "set": "xy ancient origins",
+      "number": "",
+      "condition": "Light Played",
+      "price": 145.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [
+        "Dragon"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAwOTY3NTg2Mg=="
     },
     {
       "id": "0267",
@@ -4913,6 +5138,27 @@
         "Sweets"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTg0MjQ2MDQx"
+    },
+    {
+      "id": "0434",
+      "name": "Jirachi",
+      "set": "xy promos",
+      "number": "XY112",
+      "condition": "Light Played",
+      "price": 96.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Pink",
+        "Cosmic",
+        "Nature",
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTczNTEyNjQ5"
     },
     {
       "id": "0282",
@@ -5494,15 +5740,15 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NTAx"
     },
     {
-      "id": "0367",
+      "id": "0424",
       "name": "Houndoom EX (Full Art)",
       "set": "xy breakthrough",
       "number": "",
       "condition": "Light Played",
       "price": 40.0,
       "quantity": 1,
-      "image": "images/0367.jpg",
-      "imageFull": "images/full/0367.jpg",
+      "image": "",
+      "imageFull": "",
       "dateAdded": "2026-12-08",
       "notes": "",
       "tags": [],
@@ -5525,6 +5771,21 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NDM0"
+    },
+    {
+      "id": "0443",
+      "name": "Shaymin",
+      "set": "xy promos",
+      "number": "XY115",
+      "condition": "Light Played",
+      "price": 72.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NDI2"
     },
     {
       "id": "0454",
@@ -5587,6 +5848,48 @@
       "notes": "",
       "tags": [],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4MzY1"
+    },
+    {
+      "id": "0447",
+      "name": "Vaporeon VMAX",
+      "set": "SWSH182",
+      "number": "",
+      "condition": "Light Played",
+      "price": 89.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-09",
+      "notes": "",
+      "tags": [
+        "Promo",
+        "Eeveelution",
+        "Cute",
+        "Camoe",
+        "Multiple Pokemon"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4MzU1"
+    },
+    {
+      "id": "0308",
+      "name": "Flareon VMAX",
+      "set": "swsh sword and shield promo cards",
+      "number": "SWSH180",
+      "condition": "Light Played",
+      "price": 76.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-08",
+      "notes": "",
+      "tags": [
+        "Promo",
+        "Eeveelution",
+        "Cute",
+        "Mutliple Pokemon",
+        "Cameo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4MzUw"
     },
     {
       "id": "0273",
