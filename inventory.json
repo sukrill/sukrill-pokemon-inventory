@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-10T19:04",
-  "totalCards": 304,
-  "totalValue": 18459.0,
+  "lastUpdated": "2026-12-11T08:01",
+  "totalCards": 299,
+  "totalValue": 18256.0,
   "cards": [
     {
       "id": "0463",
@@ -31,8 +31,8 @@
       "condition": "Near Mint",
       "price": 42.0,
       "quantity": 1,
-      "image": "",
-      "imageFull": "",
+      "image": "images/0203.jpg",
+      "imageFull": "images/full/0203.jpg",
       "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
@@ -348,21 +348,6 @@
         "Promo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcwNzQ1NzQ4MA=="
-    },
-    {
-      "id": "0302",
-      "name": "Bulbasaur",
-      "set": "EX FireRed & LeafGreen",
-      "number": "054/112",
-      "condition": "Light Played",
-      "price": 13.0,
-      "quantity": 1,
-      "image": "images/0302.jpg",
-      "imageFull": "images/full/0302.jpg",
-      "dateAdded": "2026-11-29",
-      "notes": "",
-      "tags": [],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY4NjEwODY5MQ=="
     },
     {
       "id": "0333",
@@ -1009,8 +994,8 @@
       "condition": "Light Played",
       "price": 12.0,
       "quantity": 1,
-      "image": "",
-      "imageFull": "",
+      "image": "images/0212.jpg",
+      "imageFull": "images/full/0212.jpg",
       "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
@@ -2253,8 +2238,8 @@
       "condition": "Light Played",
       "price": 200.0,
       "quantity": 1,
-      "image": "",
-      "imageFull": "",
+      "image": "images/0258.jpg",
+      "imageFull": "images/full/0258.jpg",
       "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
@@ -3220,24 +3205,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2MDM3ODQwOQ=="
     },
     {
-      "id": "0374",
-      "name": "Galarian Ponyta",
-      "set": "SWSH: Sword & Shield Promo Cards",
-      "number": "SWSH013",
-      "condition": "Light Played",
-      "price": 16.0,
-      "quantity": 1,
-      "image": "images/0374.jpg",
-      "imageFull": "images/full/0374.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY1NDA4NTc1Mg=="
-    },
-    {
       "id": "0714",
       "name": "PokeKyun Froslass",
       "set": "CP3: PokeKyun Collection",
@@ -3461,27 +3428,6 @@
         "Cameo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQxNTUyMDg3Mg=="
-    },
-    {
-      "id": "0701",
-      "name": "Reshiram (Full Art)",
-      "set": "Legendary Treasures: Radiant Collection",
-      "number": "",
-      "condition": "Light Played",
-      "price": 120.0,
-      "quantity": 1,
-      "image": "images/0701.jpg",
-      "imageFull": "images/full/0701.jpg",
-      "dateAdded": "2026-10-24",
-      "notes": "",
-      "tags": [
-        "RC22/RC25",
-        "Cute",
-        "Floral",
-        "Flowers",
-        "Roses"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQxNTUwNzQzMQ=="
     },
     {
       "id": "0300",
@@ -4074,8 +4020,8 @@
       "condition": "Light Played",
       "price": 90.0,
       "quantity": 1,
-      "image": "",
-      "imageFull": "",
+      "image": "images/0202.jpg",
+      "imageFull": "images/full/0202.jpg",
       "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
@@ -4236,8 +4182,8 @@
       "condition": "Light Played",
       "price": 90.0,
       "quantity": 1,
-      "image": "",
-      "imageFull": "",
+      "image": "images/0233.jpg",
+      "imageFull": "images/full/0233.jpg",
       "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
@@ -4417,21 +4363,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA1NTg1NTY0OA=="
     },
     {
-      "id": "0342",
-      "name": "Articuno",
-      "set": "SV09: Journey Together",
-      "number": "161/159",
-      "condition": "Near Mint",
-      "price": 16.0,
-      "quantity": 1,
-      "image": "images/0342.jpg",
-      "imageFull": "images/full/0342.jpg",
-      "dateAdded": "2026-11-24",
-      "notes": "",
-      "tags": [],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA1NTg1NTU3MQ=="
-    },
-    {
       "id": "0382",
       "name": "Jasmine's Gaze",
       "set": "SV08: Surging Sparks",
@@ -4511,8 +4442,8 @@
       "condition": "Light Played",
       "price": 26.0,
       "quantity": 1,
-      "image": "",
-      "imageFull": "",
+      "image": "images/0262.jpg",
+      "imageFull": "images/full/0262.jpg",
       "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
@@ -5606,27 +5537,6 @@
         "Stamp"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDUzOTUw"
-    },
-    {
-      "id": "0729",
-      "name": "Shaymin EX (Full Art)",
-      "set": "Legendary Treasures: Radiant Collection",
-      "number": "",
-      "condition": "Light Played",
-      "price": 38.0,
-      "quantity": 1,
-      "image": "images/0729.jpg",
-      "imageFull": "images/full/0729.jpg",
-      "dateAdded": "2026-11-11",
-      "notes": "",
-      "tags": [
-        "RC21/RC25",
-        "Cute",
-        "Flower",
-        "Floral",
-        "Flowers"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NzAy"
     },
     {
       "id": "0279",
