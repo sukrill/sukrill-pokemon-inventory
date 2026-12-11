@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-09T22:12",
-  "totalCards": 302,
-  "totalValue": 18300.0,
+  "lastUpdated": "2026-12-10T19:04",
+  "totalCards": 304,
+  "totalValue": 18459.0,
   "cards": [
     {
       "id": "0463",
@@ -24,16 +24,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjczMTQ3NTI2NA=="
     },
     {
-      "id": "0458",
+      "id": "0203",
       "name": "Piplup",
       "set": "POP Series 6",
       "number": "",
       "condition": "Near Mint",
       "price": 42.0,
       "quantity": 1,
-      "image": "images/0458.jpg",
-      "imageFull": "images/full/0458.jpg",
-      "dateAdded": "2026-12-09",
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
         "Atsuko Nishida",
@@ -1002,16 +1002,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzODc4MA=="
     },
     {
-      "id": "0435",
+      "id": "0212",
       "name": "Pachirisu",
       "set": "majestic dawn",
       "number": "",
       "condition": "Light Played",
       "price": 12.0,
       "quantity": 1,
-      "image": "images/0435.jpg",
-      "imageFull": "images/full/0435.jpg",
-      "dateAdded": "2026-12-08",
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
         "Tomokazu Komiya",
@@ -2246,16 +2246,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg4MjA0OTk3MA=="
     },
     {
-      "id": "0361",
+      "id": "0258",
       "name": "Mew (55)",
       "set": "Expedition",
       "number": "",
       "condition": "Light Played",
       "price": 200.0,
       "quantity": 1,
-      "image": "images/0361.jpg",
-      "imageFull": "images/full/0361.jpg",
-      "dateAdded": "2026-12-03",
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-10",
       "notes": "",
       "tags": [
         "Hajime Kusajima",
@@ -3421,24 +3421,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ1MzEwMTkzOA=="
     },
     {
-      "id": "0285",
-      "name": "Blissey V (Alternate Full Art)",
-      "set": "SWSH06: Chilling Reign",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 47.0,
-      "quantity": 1,
-      "image": "images/0285.jpg",
-      "imageFull": "images/full/0285.jpg",
-      "dateAdded": "2026-12-04",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Pink"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ1MzA3Mjk4NA=="
-    },
-    {
       "id": "0392",
       "name": "Mischievous Pichu",
       "set": "S-P: Sword & Shield Promos",
@@ -4085,6 +4067,27 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE1ODI2NTYxOA=="
     },
     {
+      "id": "0202",
+      "name": "Snorlax",
+      "set": "Unbroken Bonds",
+      "number": "SM",
+      "condition": "Light Played",
+      "price": 90.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-10",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Multiple Pokemon",
+        "Pikachu",
+        "Derpy",
+        "Torchic"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NjA1OTg3OQ=="
+    },
+    {
       "id": "0718",
       "name": "Espurr",
       "set": "Generations: Radiant Collection",
@@ -4224,6 +4227,27 @@
         "Cameo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODUwMA=="
+    },
+    {
+      "id": "0233",
+      "name": "Light Jolteon",
+      "set": "Neo Destiny",
+      "number": "",
+      "condition": "Light Played",
+      "price": 90.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-10",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Eeveelution",
+        "Togepi",
+        "Multiple Pokemon",
+        "Cameo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTEyODkwNzc0OA=="
     },
     {
       "id": "0700",
@@ -4478,6 +4502,23 @@
         "Promo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA0NTA0MTM0Mg=="
+    },
+    {
+      "id": "0262",
+      "name": "M Sharpedo EX",
+      "set": "XY Promos",
+      "number": "XY200",
+      "condition": "Light Played",
+      "price": 26.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-10",
+      "notes": "",
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA0NTA0MTMwNQ=="
     },
     {
       "id": "0347",
