@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-11T08:01",
-  "totalCards": 299,
-  "totalValue": 18256.0,
+  "lastUpdated": "2026-12-11T19:02",
+  "totalCards": 296,
+  "totalValue": 18096.0,
   "cards": [
     {
       "id": "0463",
@@ -987,25 +987,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzODc4MA=="
     },
     {
-      "id": "0212",
-      "name": "Pachirisu",
-      "set": "majestic dawn",
-      "number": "",
-      "condition": "Light Played",
-      "price": 12.0,
-      "quantity": 1,
-      "image": "images/0212.jpg",
-      "imageFull": "images/full/0212.jpg",
-      "dateAdded": "2026-12-10",
-      "notes": "",
-      "tags": [
-        "Tomokazu Komiya",
-        "Cute",
-        "Vintage"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzNjkzMQ=="
-    },
-    {
       "id": "0364",
       "name": "Pachirisu",
       "set": "Call of Legends",
@@ -1424,6 +1405,26 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjA2MjU0NjAyNg=="
     },
     {
+      "id": "0271",
+      "name": "Espeon & Deoxys GX",
+      "set": "SM Promos",
+      "number": "SM240",
+      "condition": "Near Mint",
+      "price": 130.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-11",
+      "notes": "",
+      "tags": [
+        "Promo",
+        "Cute",
+        "Tag Team",
+        "Multiple Pokemon"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjAzMTQzOTU5OA=="
+    },
+    {
       "id": "0314",
       "name": "Pikachu",
       "set": "SV: Scarlet & Violet 151",
@@ -1459,24 +1460,6 @@
         "Multiple Pokemon"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjAyOTUyMDkxOQ=="
-    },
-    {
-      "id": "0297",
-      "name": "Ampharos EX (87 Full Art)",
-      "set": "Ancient Origins",
-      "number": "XY",
-      "condition": "Light Played",
-      "price": 50.0,
-      "quantity": 1,
-      "image": "images/0297.jpg",
-      "imageFull": "images/full/0297.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Full Art"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjAyNzQwNjg2MA=="
     },
     {
       "id": "0304",
@@ -3162,26 +3145,6 @@
         "Shark"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2OTAwMjg4Nw=="
-    },
-    {
-      "id": "0416",
-      "name": "Rocket's Snorlax",
-      "set": "Gym Heroes",
-      "number": "",
-      "condition": "Light Played",
-      "price": 60.0,
-      "quantity": 1,
-      "image": "images/0416.jpg",
-      "imageFull": "images/full/0416.jpg",
-      "dateAdded": "2026-12-08",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Sleeping",
-        "Team Rocket",
-        "Food"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2MTA5NTczMw=="
     },
     {
       "id": "0278",
@@ -5781,21 +5744,6 @@
         "Cameo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4MzUw"
-    },
-    {
-      "id": "0273",
-      "name": "Gengar",
-      "set": "Legend Maker 5/92",
-      "number": "",
-      "condition": "Light Played",
-      "price": 168.0,
-      "quantity": 1,
-      "image": "images/0273.jpg",
-      "imageFull": "images/full/0273.jpg",
-      "dateAdded": "2026-06-04",
-      "notes": "",
-      "tags": [],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTQ1ODc3NjY4"
     },
     {
       "id": "0296",
