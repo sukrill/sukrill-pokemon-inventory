@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-15T19:02",
-  "totalCards": 304,
-  "totalValue": 18338.0,
+  "lastUpdated": "2026-12-16T19:02",
+  "totalCards": 312,
+  "totalValue": 18784.0,
   "cards": [
     {
       "id": "0465",
@@ -801,25 +801,25 @@
     },
     {
       "id": "0728",
-      "name": "PokeKyun",
-      "set": "CP3: PokeKyun Collection (CP3)",
-      "number": "Swablu",
-      "condition": "Near Mint",
-      "price": 35.0,
+      "name": "Cinccino",
+      "set": "Legendary Treasures: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 19.0,
       "quantity": 1,
       "image": "images/0728.jpg",
       "imageFull": "images/full/0728.jpg",
       "dateAdded": "2026-11-11",
       "notes": "",
       "tags": [
-        "PokeKyun",
-        "Heart Holo Pattern",
-        "Japanese Radiant Collection",
+        "RC19/RC25",
         "Cute",
-        "Pink",
-        "Multiple Pokemon"
+        "Hearts",
+        "Dessert",
+        "Treat",
+        "Candy"
       ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTYwNTk1MzMzNA=="
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4OTkyMzg0Nw=="
     },
     {
       "id": "0722",
@@ -3122,16 +3122,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTcxMjI4MDE0Mw=="
     },
     {
-      "id": "0713",
+      "id": "0760",
       "name": "PokeKyun Fletchling",
       "set": "CP3: PokeKyun Collection",
       "number": "",
       "condition": "Near Mint",
       "price": 35.0,
       "quantity": 1,
-      "image": "images/0713.jpg",
-      "imageFull": "images/full/0713.jpg",
-      "dateAdded": "2026-08-04",
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-16",
       "notes": "",
       "tags": [
         "Pink",
@@ -3340,25 +3340,65 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY1NDA4NTc1Mg=="
     },
     {
-      "id": "0714",
-      "name": "Charmeleon",
-      "set": "Generations: Radiant Collection",
+      "id": "0717",
+      "name": "Growlithe",
+      "set": "Legendary Treasures: Radiant Collection",
       "number": "",
       "condition": "Light Played",
-      "price": 22.0,
+      "price": 26.0,
       "quantity": 1,
-      "image": "images/0714.jpg",
-      "imageFull": "images/full/0714.jpg",
-      "dateAdded": "2026-08-04",
+      "image": "images/0717.jpg",
+      "imageFull": "images/full/0717.jpg",
+      "dateAdded": "2026-12-16",
       "notes": "",
       "tags": [
-        "RC4/RC32",
+        "RC4/RC25",
         "Cute",
-        "Storyline",
-        "Story",
-        "People"
+        "Multiple Pokemon"
       ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4MjIxMDA3Ng=="
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY1Mjc1Mjc1Mg=="
+    },
+    {
+      "id": "0761",
+      "name": "PokeKyun Froslass",
+      "set": "CP3: PokeKyun Collection",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 33.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-16",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Japanese",
+        "PokeKyun Collection",
+        "Radiant Collection"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTYzMzYzNjg1Ng=="
+    },
+    {
+      "id": "0763",
+      "name": "PokeKyun",
+      "set": "CP3: PokeKyun Collection (CP3)",
+      "number": "Swablu",
+      "condition": "Near Mint",
+      "price": 35.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-16",
+      "notes": "",
+      "tags": [
+        "PokeKyun",
+        "Heart Holo Pattern",
+        "Japanese Radiant Collection",
+        "Cute",
+        "Pink",
+        "Multiple Pokemon"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTYwNTk1MzMzNA=="
     },
     {
       "id": "0317",
@@ -3398,24 +3438,25 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU0ODUzNTg5OA=="
     },
     {
-      "id": "0715",
-      "name": "Charmander",
-      "set": "Generations: Radiant Collection",
+      "id": "0762",
+      "name": "PokeKyun Flabebe",
+      "set": "CP3: PokeKyun Collection",
       "number": "",
-      "condition": "Light Played",
-      "price": 21.0,
+      "condition": "Near Mint",
+      "price": 32.0,
       "quantity": 1,
-      "image": "images/0715.jpg",
-      "imageFull": "images/full/0715.jpg",
-      "dateAdded": "2026-08-04",
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-16",
       "notes": "",
       "tags": [
-        "RC3/RC32",
+        "Japanese Radiant Collection",
+        "Fairy",
         "Cute",
-        "Storyline",
-        "Story"
+        "Heart Holo Pattern",
+        "PokeKyun Collection"
       ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4MjIxMDA0MQ=="
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTUwMjk5NjI4OQ=="
     },
     {
       "id": "0239",
@@ -3541,6 +3582,27 @@
         "Cameo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQxNTUyMDg3Mg=="
+    },
+    {
+      "id": "0703",
+      "name": "Reshiram (Full Art)",
+      "set": "Legendary Treasures: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 130.0,
+      "quantity": 1,
+      "image": "images/0703.jpg",
+      "imageFull": "images/full/0703.jpg",
+      "dateAdded": "2026-12-16",
+      "notes": "",
+      "tags": [
+        "RC22/RC25",
+        "Cute",
+        "Floral",
+        "Flowers",
+        "Roses"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQxNTUwNzQzMQ=="
     },
     {
       "id": "0300",
@@ -3798,6 +3860,47 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4MjIxMDc4MA=="
+    },
+    {
+      "id": "0714",
+      "name": "Charmeleon",
+      "set": "Generations: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 22.0,
+      "quantity": 1,
+      "image": "images/0714.jpg",
+      "imageFull": "images/full/0714.jpg",
+      "dateAdded": "2026-08-04",
+      "notes": "",
+      "tags": [
+        "RC4/RC32",
+        "Cute",
+        "Storyline",
+        "Story",
+        "People"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4MjIxMDA3Ng=="
+    },
+    {
+      "id": "0715",
+      "name": "Charmander",
+      "set": "Generations: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 21.0,
+      "quantity": 1,
+      "image": "images/0715.jpg",
+      "imageFull": "images/full/0715.jpg",
+      "dateAdded": "2026-08-04",
+      "notes": "",
+      "tags": [
+        "RC3/RC32",
+        "Cute",
+        "Storyline",
+        "Story"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4MjIxMDA0MQ=="
     },
     {
       "id": "0204",
@@ -4222,6 +4325,26 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODU2NQ=="
     },
     {
+      "id": "0710",
+      "name": "Pikachu",
+      "set": "Legendary Treasures: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 83.0,
+      "quantity": 1,
+      "image": "images/0710.jpg",
+      "imageFull": "images/full/0710.jpg",
+      "dateAdded": "2026-12-16",
+      "notes": "",
+      "tags": [
+        "RC7/RC25",
+        "Pink",
+        "Stars",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODU1Nw=="
+    },
+    {
       "id": "0708",
       "name": "Flareon EX",
       "set": "Generations: Radiant Collection",
@@ -4322,6 +4445,27 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTEwOTIwMzQ1OA=="
+    },
+    {
+      "id": "0706",
+      "name": "Gardevoir EX (Full Art)",
+      "set": "Generations: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 85.0,
+      "quantity": 1,
+      "image": "images/0706.jpg",
+      "imageFull": "images/full/0706.jpg",
+      "dateAdded": "2026-12-16",
+      "notes": "",
+      "tags": [
+        "RC30/RC32",
+        "Cute",
+        "Pink",
+        "Multiple Pokemon",
+        "Cameo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTEwOTIwMDkwNQ=="
     },
     {
       "id": "0709",
@@ -5643,6 +5787,27 @@
         "Stamp"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDUzOTUw"
+    },
+    {
+      "id": "0711",
+      "name": "Shaymin EX (Full Art)",
+      "set": "Legendary Treasures: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 38.0,
+      "quantity": 1,
+      "image": "images/0711.jpg",
+      "imageFull": "images/full/0711.jpg",
+      "dateAdded": "2026-12-16",
+      "notes": "",
+      "tags": [
+        "RC21/RC25",
+        "Cute",
+        "Flower",
+        "Floral",
+        "Flowers"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NzAy"
     },
     {
       "id": "0279",
