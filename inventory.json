@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-16T19:02",
-  "totalCards": 312,
-  "totalValue": 18784.0,
+  "lastUpdated": "2026-12-17T19:03",
+  "totalCards": 307,
+  "totalValue": 18726.0,
   "cards": [
     {
       "id": "0465",
@@ -74,26 +74,6 @@
         "Vintage"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc1NDI3MTM1Nw=="
-    },
-    {
-      "id": "0463",
-      "name": "Tirtouga",
-      "set": "SV: Black Bolt",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 25.0,
-      "quantity": 1,
-      "image": "images/0463.jpg",
-      "imageFull": "images/full/0463.jpg",
-      "dateAdded": "2026-12-09",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Ocean",
-        "Sea",
-        "Akino Fukuji"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjczMTQ3NTI2NA=="
     },
     {
       "id": "0203",
@@ -274,25 +254,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNDgyMzYzMg=="
     },
     {
-      "id": "0418",
-      "name": "Erika's Jumpluff",
-      "set": "pokemon vs",
-      "number": "",
-      "condition": "Light Played",
-      "price": 56.0,
-      "quantity": 1,
-      "image": "images/0418.jpg",
-      "imageFull": "images/full/0418.jpg",
-      "dateAdded": "2026-12-08",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "VS Series",
-        "Japanese Exclusive"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNDgyMTM2Ng=="
-    },
-    {
       "id": "0237",
       "name": "Grimer",
       "set": "Vending Machine Series 2 (Red)",
@@ -420,6 +381,21 @@
         "Promo"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcwNzQ1NzQ4MA=="
+    },
+    {
+      "id": "0342",
+      "name": "Bulbasaur",
+      "set": "EX FireRed & LeafGreen",
+      "number": "054/112",
+      "condition": "Light Played",
+      "price": 13.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-17",
+      "notes": "",
+      "tags": [],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY4NjEwODY5MQ=="
     },
     {
       "id": "0333",
@@ -747,24 +723,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjIwMzc0MTQwMw=="
     },
     {
-      "id": "0248",
-      "name": "Pachirisu",
-      "set": "pop series 9",
-      "number": "",
-      "condition": "Light Played",
-      "price": 10.0,
-      "quantity": 1,
-      "image": "images/0248.jpg",
-      "imageFull": "images/full/0248.jpg",
-      "dateAdded": "2026-12-08",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Midori Harada"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjIwMzczNjY1NQ=="
-    },
-    {
       "id": "0226",
       "name": "Meganium (Prime)",
       "set": "HeartGold SoulSilver",
@@ -1039,25 +997,6 @@
         "Atsuko Nishida"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzODc4MA=="
-    },
-    {
-      "id": "0212",
-      "name": "Pachirisu",
-      "set": "majestic dawn",
-      "number": "",
-      "condition": "Light Played",
-      "price": 12.0,
-      "quantity": 1,
-      "image": "images/0212.jpg",
-      "imageFull": "images/full/0212.jpg",
-      "dateAdded": "2026-12-13",
-      "notes": "",
-      "tags": [
-        "Tomokazu Komiya",
-        "Cute",
-        "Vintage"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzNjkzMQ=="
     },
     {
       "id": "0364",
@@ -4635,6 +4574,26 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA1NTg1NTUxNw=="
     },
     {
+      "id": "0700",
+      "name": "Mew EX (Full Art)",
+      "set": "Legendary Treasures: Radiant Collection",
+      "number": "",
+      "condition": "Light Played",
+      "price": 220.0,
+      "quantity": 1,
+      "image": "images/0700.jpg",
+      "imageFull": "images/full/0700.jpg",
+      "dateAdded": "2026-12-17",
+      "notes": "",
+      "tags": [
+        "RC24/RC25",
+        "Cute",
+        "Pink",
+        "Stars"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTA1NTUyMzgzMw=="
+    },
+    {
       "id": "0419",
       "name": "Latios EX (101 Full Art)",
       "set": "Roaring Skies",
@@ -4875,25 +4834,6 @@
         "Starter Pokemon"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNDYyMw=="
-    },
-    {
-      "id": "0354",
-      "name": "Simisear VSTAR",
-      "set": "Crown Zenith: Galarian Gallery",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 38.0,
-      "quantity": 1,
-      "image": "images/0354.jpg",
-      "imageFull": "images/full/0354.jpg",
-      "dateAdded": "2026-08-11",
-      "notes": "",
-      "tags": [
-        "GG37/GG70",
-        "Cute",
-        "Derpy"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNDU5Mw=="
     },
     {
       "id": "0386",
@@ -5438,27 +5378,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0Mzg2"
     },
     {
-      "id": "0293",
-      "name": "Shaymin EX",
-      "set": "XY Promos",
-      "number": "",
-      "condition": "Light Played",
-      "price": 78.0,
-      "quantity": 1,
-      "image": "images/0293.jpg",
-      "imageFull": "images/full/0293.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Floral",
-        "Pink",
-        "Flowers",
-        "Multiple Pokemon"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0MzY1"
-    },
-    {
       "id": "0259",
       "name": "Umbreon",
       "set": "BW93",
@@ -5933,21 +5852,6 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NDM0"
-    },
-    {
-      "id": "0443",
-      "name": "Shaymin",
-      "set": "xy promos",
-      "number": "XY115",
-      "condition": "Light Played",
-      "price": 72.0,
-      "quantity": 1,
-      "image": "images/0443.jpg",
-      "imageFull": "images/full/0443.jpg",
-      "dateAdded": "2026-12-08",
-      "notes": "",
-      "tags": [],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NDI2"
     },
     {
       "id": "0454",
