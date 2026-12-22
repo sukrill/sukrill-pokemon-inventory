@@ -1,8 +1,57 @@
 {
-  "lastUpdated": "2026-12-20T19:03",
-  "totalCards": 308,
-  "totalValue": 18518.0,
+  "lastUpdated": "2026-12-21T19:03",
+  "totalCards": 312,
+  "totalValue": 18683.0,
   "cards": [
+    {
+      "id": "0430",
+      "name": "Ponyta",
+      "set": "ex firered and leafgreen",
+      "number": "",
+      "condition": "Light Played",
+      "price": 30.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-21",
+      "notes": "",
+      "tags": [],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc4NzQ2NTYzNg=="
+    },
+    {
+      "id": "0415",
+      "name": "Ledyba",
+      "set": "southern islands",
+      "number": "",
+      "condition": "Light Played",
+      "price": 60.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-21",
+      "notes": "",
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc4NzQ0MzQyNw=="
+    },
+    {
+      "id": "0374",
+      "name": "Dedenne",
+      "set": "sm forbidden light",
+      "number": "",
+      "condition": "Light Played",
+      "price": 35.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-21",
+      "notes": "",
+      "tags": [
+        "RC10/RC32"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc4NzQ0MTExNQ=="
+    },
     {
       "id": "0223",
       "name": "Sylveon",
@@ -4756,6 +4805,25 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNTA1MA=="
+    },
+    {
+      "id": "0418",
+      "name": "Light Slowbro",
+      "set": "Neo Destiny",
+      "number": "",
+      "condition": "Light Played",
+      "price": 40.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2026-12-21",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Tomokazu Komiya",
+        "Pink"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTAzOTExNTAyOQ=="
     },
     {
       "id": "0331",
