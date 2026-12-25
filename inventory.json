@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T19:03",
-  "totalCards": 311,
-  "totalValue": 18629.0,
+  "lastUpdated": "2026-12-24T19:03",
+  "totalCards": 309,
+  "totalValue": 18539.0,
   "cards": [
     {
       "id": "0430",
@@ -1889,28 +1889,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAzNTc2Ng=="
     },
     {
-      "id": "0912",
-      "name": "Pikachu Berkemeja Batik 155/SV-P Blue",
-      "set": "Indonesia Journey Promo",
-      "number": "",
-      "condition": "New",
-      "price": 45.0,
-      "quantity": 1,
-      "image": "images/0912.jpg",
-      "imageFull": "images/full/0912.jpg",
-      "dateAdded": "2026-08-16",
-      "notes": "",
-      "tags": [
-        "Indonesia Journey Promo",
-        "Cute",
-        "Indonesian Exclusive",
-        "Stamped",
-        "Stamp",
-        "Sealed"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAzMjUyMg=="
-    },
-    {
       "id": "0911",
       "name": "Pikachu Berkemeja Batik 190/SV-P Pink",
       "set": "Indonesia Journey Promo",
@@ -1931,28 +1909,6 @@
         "Sealed"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAyOTgyOA=="
-    },
-    {
-      "id": "0913",
-      "name": "Pikachu Berkemeja Batik 154/SV-P Purple",
-      "set": "Indonesia Journey Promo",
-      "number": "",
-      "condition": "New",
-      "price": 45.0,
-      "quantity": 1,
-      "image": "images/0913.jpg",
-      "imageFull": "images/full/0913.jpg",
-      "dateAdded": "2026-08-16",
-      "notes": "",
-      "tags": [
-        "Indonesia Journey Promo",
-        "Cute",
-        "Indonesian Exclusive",
-        "Stamped",
-        "Stamp",
-        "Sealed"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAyNjA2Mg=="
     },
     {
       "id": "0921",
