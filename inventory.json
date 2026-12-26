@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-24T19:03",
-  "totalCards": 309,
-  "totalValue": 18539.0,
+  "lastUpdated": "2026-12-25T19:02",
+  "totalCards": 308,
+  "totalValue": 18512.0,
   "cards": [
     {
       "id": "0430",
@@ -4032,25 +4032,6 @@
         "Cute"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODY1Nw=="
-    },
-    {
-      "id": "0718",
-      "name": "Dedenne",
-      "set": "Generations: Radiant Collection",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 27.0,
-      "quantity": 1,
-      "image": "images/0718.jpg",
-      "imageFull": "images/full/0718.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "RC10/RC32",
-        "Cute",
-        "Derpy"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODYwNg=="
     },
     {
       "id": "0719",
