@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-25T19:02",
-  "totalCards": 308,
-  "totalValue": 18512.0,
+  "lastUpdated": "2026-12-26T19:03",
+  "totalCards": 301,
+  "totalValue": 18120.0,
   "cards": [
     {
       "id": "0430",
@@ -1303,25 +1303,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjA2MjcxNTUyMw=="
     },
     {
-      "id": "0233",
-      "name": "Minun",
-      "set": "EX Trainer Kit 2: Plusle & Minun",
-      "number": "",
-      "condition": "Light Played",
-      "price": 27.0,
-      "quantity": 1,
-      "image": "images/0233.jpg",
-      "imageFull": "images/full/0233.jpg",
-      "dateAdded": "2026-12-18",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Connecting Art",
-        "Connecting Cards"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjA2MjY3NTkxNQ=="
-    },
-    {
       "id": "0234",
       "name": "Plusle",
       "set": "EX Trainer Kit 2: Plusle & Minun",
@@ -2334,26 +2315,6 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTgyMDg3MDgwNQ=="
-    },
-    {
-      "id": "0326",
-      "name": "Cleffa",
-      "set": "Reverse Holo",
-      "number": "",
-      "condition": "Light Played",
-      "price": 34.0,
-      "quantity": 1,
-      "image": "images/0326.jpg",
-      "imageFull": "images/full/0326.jpg",
-      "dateAdded": "2026-11-24",
-      "notes": "",
-      "tags": [
-        "Shibuzoh",
-        "Cute",
-        "Pink",
-        "Super Pink Show"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTc5MjM0MjQ3Mw=="
     },
     {
       "id": "0391",
@@ -3613,24 +3574,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4NzE4ODkzNw=="
     },
     {
-      "id": "0426",
-      "name": "Glaceon ex",
-      "set": "SV8a: Terastal Fest ex",
-      "number": "206/187",
-      "condition": "Near Mint",
-      "price": 60.0,
-      "quantity": 1,
-      "image": "images/0426.jpg",
-      "imageFull": "images/full/0426.jpg",
-      "dateAdded": "2026-08-19",
-      "notes": "",
-      "tags": [
-        "Eeveelution",
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4NTcyMTE2NA=="
-    },
-    {
       "id": "0720",
       "name": "Jirachi",
       "set": "Generations: Radiant Collection",
@@ -3881,26 +3824,6 @@
         "Cute"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDQ2Nw=="
-    },
-    {
-      "id": "0219",
-      "name": "Glaceon",
-      "set": "Black and White Promos",
-      "number": "BW90",
-      "condition": "Light Played",
-      "price": 67.0,
-      "quantity": 1,
-      "image": "images/0219.jpg",
-      "imageFull": "images/full/0219.jpg",
-      "dateAdded": "2026-08-16",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Cute",
-        "Eeveelution",
-        "Pink"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDM5Mg=="
     },
     {
       "id": "0346",
@@ -5261,62 +5184,6 @@
         "Cute"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0MzE5"
-    },
-    {
-      "id": "0221",
-      "name": "Espeon BW92",
-      "set": "black and white promos",
-      "number": "",
-      "condition": "Light Played",
-      "price": 76.0,
-      "quantity": 1,
-      "image": "images/0221.jpg",
-      "imageFull": "images/full/0221.jpg",
-      "dateAdded": "2026-12-18",
-      "notes": "",
-      "tags": [
-        "Eeveelution",
-        "Promo"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0MzEy"
-    },
-    {
-      "id": "0220",
-      "name": "Jolteon",
-      "set": "BW91",
-      "number": "",
-      "condition": "Light Played",
-      "price": 65.0,
-      "quantity": 1,
-      "image": "images/0220.jpg",
-      "imageFull": "images/full/0220.jpg",
-      "dateAdded": "2026-11-21",
-      "notes": "",
-      "tags": [
-        "Eeveelution"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0MzEx"
-    },
-    {
-      "id": "0218",
-      "name": "Leafeon",
-      "set": "black and white promos",
-      "number": "BW87",
-      "condition": "Light Played",
-      "price": 63.0,
-      "quantity": 1,
-      "image": "images/0218.jpg",
-      "imageFull": "images/full/0218.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "Eeveelution",
-        "Promo",
-        "Cute",
-        "Floral",
-        "Flowers"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0Mjg2"
     },
     {
       "id": "0235",
