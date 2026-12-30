@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-28T19:02",
-  "totalCards": 304,
-  "totalValue": 18262.0,
+  "lastUpdated": "2026-12-29T19:03",
+  "totalCards": 298,
+  "totalValue": 17903.0,
   "cards": [
     {
       "id": "0430",
@@ -649,21 +649,6 @@
       "listingUrl": ""
     },
     {
-      "id": "0251",
-      "name": "Raichu",
-      "set": "POP Series 9",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 19.0,
-      "quantity": 1,
-      "image": "images/0251.jpg",
-      "imageFull": "images/full/0251.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [],
-      "listingUrl": ""
-    },
-    {
       "id": "0250",
       "name": "Pikachu",
       "set": "pop series 9",
@@ -758,19 +743,15 @@
       "name": "Dhelmise",
       "set": "ME05: Pitch Black",
       "number": "091/084",
-      "condition": "Light Played",
+      "condition": "Near Mint",
       "price": 8.0,
       "quantity": 1,
       "image": "images/0350.jpg",
       "imageFull": "images/full/0350.jpg",
       "dateAdded": "2026-08-18",
       "notes": "",
-      "tags": [
-        "Nakamura Ippan",
-        "Cameo",
-        "Multiple Pokemon"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4NjEwOTk0MA=="
+      "tags": [],
+      "listingUrl": ""
     },
     {
       "id": "0362",
@@ -833,24 +814,6 @@
         "League and Championship Cards"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE3ODY5OTIxMA=="
-    },
-    {
-      "id": "0249",
-      "name": "Pichu",
-      "set": "pop series 9",
-      "number": "",
-      "condition": "Light Played",
-      "price": 23.0,
-      "quantity": 1,
-      "image": "images/0249.jpg",
-      "imageFull": "images/full/0249.jpg",
-      "dateAdded": "2026-08-02",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Midori Harada"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE3ODI3NTQ0NQ=="
     },
     {
       "id": "0232",
@@ -932,23 +895,6 @@
         "Vintage"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE1OTgzNjkzMQ=="
-    },
-    {
-      "id": "0364",
-      "name": "Pachirisu",
-      "set": "Call of Legends",
-      "number": "",
-      "condition": "Light Played",
-      "price": 12.0,
-      "quantity": 1,
-      "image": "images/0364.jpg",
-      "imageFull": "images/full/0364.jpg",
-      "dateAdded": "2026-12-01",
-      "notes": "",
-      "tags": [
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjEzNDg1ODcxNw=="
     },
     {
       "id": "0231",
@@ -3248,26 +3194,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ4NTMzOTQ3NQ=="
     },
     {
-      "id": "0292",
-      "name": "Galarian Rapidash V (Alternate Full Art)",
-      "set": "SWSH06: Chilling Reign",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 87.0,
-      "quantity": 1,
-      "image": "images/0292.jpg",
-      "imageFull": "images/full/0292.jpg",
-      "dateAdded": "2026-11-01",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Whimsical",
-        "Pink",
-        "Floral"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ4NDYzMTA4Mg=="
-    },
-    {
       "id": "0281",
       "name": "Meowth Gem Pack Vol.3",
       "set": "Gem Pack Vol.3",
@@ -3673,25 +3599,6 @@
         "Story"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI4MjIxMDA0MQ=="
-    },
-    {
-      "id": "0204",
-      "name": "Team Rocket's Meowth",
-      "set": "WoTC Promo",
-      "number": "",
-      "condition": "Light Played",
-      "price": 28.0,
-      "quantity": 1,
-      "image": "images/0204.jpg",
-      "imageFull": "images/full/0204.jpg",
-      "dateAdded": "2026-07-31",
-      "notes": "",
-      "tags": [
-        "WoTC promo",
-        "Black Star Promo",
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTI3NDI5NzE4NA=="
     },
     {
       "id": "0243",
@@ -5504,24 +5411,6 @@
         "Banned Cards"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NjY0"
-    },
-    {
-      "id": "0224",
-      "name": "Marill",
-      "set": "Southern Islands",
-      "number": "",
-      "condition": "Light Played",
-      "price": 190.0,
-      "quantity": 1,
-      "image": "images/0224.jpg",
-      "imageFull": "images/full/0224.jpg",
-      "dateAdded": "2026-10-17",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTUxNDQ4NTk5"
     },
     {
       "id": "0395",
