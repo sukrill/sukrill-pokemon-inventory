@@ -1,8 +1,23 @@
 {
-  "lastUpdated": "2026-12-29T19:03",
-  "totalCards": 298,
-  "totalValue": 17903.0,
+  "lastUpdated": "2026-12-30T19:02",
+  "totalCards": 286,
+  "totalValue": 17370.0,
   "cards": [
+    {
+      "id": "0248",
+      "name": "Eevee",
+      "set": "pop series 3",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 44.0,
+      "quantity": 1,
+      "image": "images/0248.jpg",
+      "imageFull": "images/full/0248.jpg",
+      "dateAdded": "2026-12-18",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
     {
       "id": "0430",
       "name": "Ponyta",
@@ -139,21 +154,6 @@
       "listingUrl": ""
     },
     {
-      "id": "0361",
-      "name": "Zapdos",
-      "set": "Fossil",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 30.0,
-      "quantity": 1,
-      "image": "images/0361.jpg",
-      "imageFull": "images/full/0361.jpg",
-      "dateAdded": "2026-12-13",
-      "notes": "",
-      "tags": [],
-      "listingUrl": ""
-    },
-    {
       "id": "0435",
       "name": "Moltres",
       "set": "Fossil",
@@ -223,21 +223,6 @@
       "quantity": 1,
       "image": "images/0219.jpg",
       "imageFull": "images/full/0219.jpg",
-      "dateAdded": "2026-12-28",
-      "notes": "",
-      "tags": [],
-      "listingUrl": ""
-    },
-    {
-      "id": "0218",
-      "name": "Flareon",
-      "set": "POP Series 3",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 32.0,
-      "quantity": 1,
-      "image": "images/0218.jpg",
-      "imageFull": "images/full/0218.jpg",
       "dateAdded": "2026-12-28",
       "notes": "",
       "tags": [],
@@ -649,16 +634,16 @@
       "listingUrl": ""
     },
     {
-      "id": "0250",
+      "id": "0251",
       "name": "Pikachu",
       "set": "pop series 9",
       "number": "",
       "condition": "Near Mint",
       "price": 23.0,
       "quantity": 1,
-      "image": "images/0250.jpg",
-      "imageFull": "images/full/0250.jpg",
-      "dateAdded": "2026-06-17",
+      "image": "images/0251.jpg",
+      "imageFull": "images/full/0251.jpg",
+      "dateAdded": "2026-12-30",
       "notes": "",
       "tags": [],
       "listingUrl": ""
@@ -728,69 +713,39 @@
       "name": "Pikachu",
       "set": "20/108 (Build-A-Bear Workshop Exclusive)",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 40.0,
       "quantity": 1,
       "image": "images/0207.jpg",
       "imageFull": "images/full/0207.jpg",
       "dateAdded": "2026-11-23",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo",
+        "Cute",
+        "Stamped",
+        "Stamp"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4NjE5NjYxMw=="
     },
     {
       "id": "0350",
       "name": "Dhelmise",
       "set": "ME05: Pitch Black",
       "number": "091/084",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 8.0,
       "quantity": 1,
       "image": "images/0350.jpg",
       "imageFull": "images/full/0350.jpg",
       "dateAdded": "2026-08-18",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
-    },
-    {
-      "id": "0362",
-      "name": "Raichu",
-      "set": "Base Set",
-      "number": "",
-      "condition": "Light Played",
-      "price": 50.0,
-      "quantity": 1,
-      "image": "images/0362.jpg",
-      "imageFull": "images/full/0362.jpg",
-      "dateAdded": "2026-11-06",
-      "notes": "",
       "tags": [
-        "Vintage",
-        "Cute",
-        "Ken Sugimori"
+        "Nakamura Ippan",
+        "Cameo",
+        "Multiple Pokemon"
       ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4MzgxNTU1MA=="
-    },
-    {
-      "id": "0370",
-      "name": "Pachirisu",
-      "set": "SV: Paldean Fates",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 14.0,
-      "quantity": 1,
-      "image": "images/0370.jpg",
-      "imageFull": "images/full/0370.jpg",
-      "dateAdded": "2026-11-24",
-      "notes": "",
-      "tags": [
-        "Pink",
-        "Baby Shiny",
-        "Baby Shinies",
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE3ODcyMDE1OA=="
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4NjEwOTk0MA=="
     },
     {
       "id": "0322",
@@ -1198,25 +1153,6 @@
         "Swirl"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjA2NTIzMTg1Nw=="
-    },
-    {
-      "id": "0266",
-      "name": "Rayquaza GX",
-      "set": "Alternate Art Promos",
-      "number": "177a/168",
-      "condition": "Light Played",
-      "price": 160.0,
-      "quantity": 1,
-      "image": "images/0266.jpg",
-      "imageFull": "images/full/0266.jpg",
-      "dateAdded": "2026-08-19",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Dragon",
-        "Full Art"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjA2NTIyNjQzNQ=="
     },
     {
       "id": "0352",
@@ -1811,28 +1747,6 @@
         "VS Series"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODEwNDQ1NQ=="
-    },
-    {
-      "id": "0910",
-      "name": "Pikachu Berkemeja Batik 101/SV-P Green",
-      "set": "Indonesia Journey Promo",
-      "number": "",
-      "condition": "New",
-      "price": 45.0,
-      "quantity": 1,
-      "image": "images/0910.jpg",
-      "imageFull": "images/full/0910.jpg",
-      "dateAdded": "2026-11-28",
-      "notes": "",
-      "tags": [
-        "Indonesia Journey Promo",
-        "Cute",
-        "Indonesian Exclusive",
-        "Stamped",
-        "Stamp",
-        "Sealed"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAzNTc2Ng=="
     },
     {
       "id": "0911",
@@ -2695,16 +2609,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTczMTQwMjg4OQ=="
     },
     {
-      "id": "0248",
+      "id": "0204",
       "name": "Surfing Pikachu",
       "set": "WoTC Promo",
       "number": "",
       "condition": "Light Played",
       "price": 65.0,
       "quantity": 1,
-      "image": "images/0248.jpg",
-      "imageFull": "images/full/0248.jpg",
-      "dateAdded": "2026-12-18",
+      "image": "images/0204.jpg",
+      "imageFull": "images/full/0204.jpg",
+      "dateAdded": "2026-12-30",
       "notes": "",
       "tags": [
         "Promo",
@@ -3037,24 +2951,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY2MDM3ODQwOQ=="
     },
     {
-      "id": "0302",
-      "name": "Galarian Ponyta",
-      "set": "SWSH: Sword & Shield Promo Cards",
-      "number": "SWSH013",
-      "condition": "Light Played",
-      "price": 14.0,
-      "quantity": 1,
-      "image": "images/0302.jpg",
-      "imageFull": "images/full/0302.jpg",
-      "dateAdded": "2026-12-13",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Cute"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTY1NDA4NTc1Mg=="
-    },
-    {
       "id": "0717",
       "name": "Growlithe",
       "set": "Legendary Treasures: Radiant Collection",
@@ -3194,6 +3090,26 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ4NTMzOTQ3NQ=="
     },
     {
+      "id": "0292",
+      "name": "Galarian Rapidash V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 98.0,
+      "quantity": 1,
+      "image": "images/0292.jpg",
+      "imageFull": "images/full/0292.jpg",
+      "dateAdded": "2026-12-30",
+      "notes": "",
+      "tags": [
+        "Cute",
+        "Whimsical",
+        "Pink",
+        "Floral"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ4NDYzMTA4Mg=="
+    },
+    {
       "id": "0281",
       "name": "Meowth Gem Pack Vol.3",
       "set": "Gem Pack Vol.3",
@@ -3298,26 +3214,6 @@
         "Roses"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQxNTUwNzQzMQ=="
-    },
-    {
-      "id": "0300",
-      "name": "Flaaffy",
-      "set": "SWSH12: Silver Tempest Trainer Gallery",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 10.0,
-      "quantity": 1,
-      "image": "images/0300.jpg",
-      "imageFull": "images/full/0300.jpg",
-      "dateAdded": "2026-09-02",
-      "notes": "",
-      "tags": [
-        "TG03/TG30",
-        "Cute",
-        "Pink",
-        "People"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQwMDc1MTg0MQ=="
     },
     {
       "id": "0307",
@@ -3637,45 +3533,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIyNDA2MTUzMg=="
     },
     {
-      "id": "0375",
-      "name": "Poke Kid (Full Art)",
-      "set": "Shining Fates",
-      "number": "",
-      "condition": "Light Played",
-      "price": 14.0,
-      "quantity": 1,
-      "image": "images/0375.jpg",
-      "imageFull": "images/full/0375.jpg",
-      "dateAdded": "2026-12-04",
-      "notes": "",
-      "tags": [
-        "Cute",
-        "Hearts",
-        "Trainer",
-        "People"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDU4OA=="
-    },
-    {
-      "id": "0225",
-      "name": "Ampharos (Prime)",
-      "set": "heartgold soulsilver",
-      "number": "",
-      "condition": "Light Played",
-      "price": 93.0,
-      "quantity": 1,
-      "image": "images/0225.jpg",
-      "imageFull": "images/full/0225.jpg",
-      "dateAdded": "2026-10-30",
-      "notes": "",
-      "tags": [
-        "Pink",
-        "Cute",
-        "PRIME"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTIxMTU2MDU3Mg=="
-    },
-    {
       "id": "0431",
       "name": "Minccino",
       "set": "SV05: Temporal Forces",
@@ -3922,25 +3779,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODYxNw=="
     },
     {
-      "id": "0718",
-      "name": "Dedenne",
-      "set": "Generations: Radiant Collection",
-      "number": "",
-      "condition": "Near Mint",
-      "price": 27.0,
-      "quantity": 1,
-      "image": "images/0718.jpg",
-      "imageFull": "images/full/0718.jpg",
-      "dateAdded": "2026-12-28",
-      "notes": "",
-      "tags": [
-        "RC10/RC32",
-        "Cute",
-        "Derpy"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODYwNg=="
-    },
-    {
       "id": "0719",
       "name": "Altaria",
       "set": "Generations: Radiant Collection",
@@ -4064,16 +3902,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTE0NTAxODUwMA=="
     },
     {
-      "id": "0328",
+      "id": "0250",
       "name": "Light Jolteon",
       "set": "Neo Destiny",
       "number": "",
       "condition": "Light Played",
       "price": 90.0,
       "quantity": 1,
-      "image": "images/0328.jpg",
-      "imageFull": "images/full/0328.jpg",
-      "dateAdded": "2026-12-04",
+      "image": "images/0250.jpg",
+      "imageFull": "images/full/0250.jpg",
+      "dateAdded": "2026-06-17",
       "notes": "",
       "tags": [
         "Cute",
@@ -4103,27 +3941,6 @@
         "Pink"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTEwOTIwMzQ1OA=="
-    },
-    {
-      "id": "0706",
-      "name": "Gardevoir EX (Full Art)",
-      "set": "Generations: Radiant Collection",
-      "number": "",
-      "condition": "Light Played",
-      "price": 85.0,
-      "quantity": 1,
-      "image": "images/0706.jpg",
-      "imageFull": "images/full/0706.jpg",
-      "dateAdded": "2026-12-16",
-      "notes": "",
-      "tags": [
-        "RC30/RC32",
-        "Cute",
-        "Pink",
-        "Multiple Pokemon",
-        "Cameo"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTEwOTIwMDkwNQ=="
     },
     {
       "id": "0709",
@@ -5060,27 +4877,6 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTY2MTkzODIx"
     },
     {
-      "id": "0291",
-      "name": "Marnie’s Morpeko",
-      "set": "SV: Scarlet & Violet Promo Cards",
-      "number": "",
-      "condition": "Light Played",
-      "price": 56.0,
-      "quantity": 1,
-      "image": "images/0291.jpg",
-      "imageFull": "images/full/0291.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "206",
-        "Promo",
-        "Pink",
-        "Cute",
-        "People"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTY2MTkzNzg4"
-    },
-    {
       "id": "0272",
       "name": "Gengar (5)",
       "set": "Fossil",
@@ -5270,31 +5066,6 @@
         "Tag Team"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDU0MDI4"
-    },
-    {
-      "id": "0217",
-      "name": "Ash's Pikachu",
-      "set": "SM Promos",
-      "number": "SM114",
-      "condition": "Light Played",
-      "price": 45.0,
-      "quantity": 1,
-      "image": "images/0217.jpg",
-      "imageFull": "images/full/0217.jpg",
-      "dateAdded": "2026-11-27",
-      "notes": "",
-      "tags": [
-        "Promo",
-        "Cute",
-        "I Choose You Pikachu",
-        "I Choose You!",
-        "Pokemon The Movie",
-        "Sun and Moon Promos",
-        "Sun & Moon Promos",
-        "Stamped",
-        "Stamp"
-      ],
-      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6OTYyMDUzOTg1"
     },
     {
       "id": "0215",
