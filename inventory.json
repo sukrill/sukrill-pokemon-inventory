@@ -1,8 +1,23 @@
 {
-  "lastUpdated": "2026-12-30T19:02",
-  "totalCards": 286,
-  "totalValue": 17370.0,
+  "lastUpdated": "2026-12-30T21:58",
+  "totalCards": 288,
+  "totalValue": 17474.0,
   "cards": [
+    {
+      "id": "0224",
+      "name": "Brock's Hitmonchan",
+      "set": "Pokemon VS 002/141 1st Edition (Japanese)",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 86.0,
+      "quantity": 1,
+      "image": "images/0224.jpg",
+      "imageFull": "images/full/0224.jpg",
+      "dateAdded": "2026-12-30",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
     {
       "id": "0248",
       "name": "Eevee",
@@ -14,6 +29,21 @@
       "image": "images/0248.jpg",
       "imageFull": "images/full/0248.jpg",
       "dateAdded": "2026-12-18",
+      "notes": "",
+      "tags": [],
+      "listingUrl": ""
+    },
+    {
+      "id": "0000",
+      "name": "Pokepeace Sweet Dreams Blind Box",
+      "set": "",
+      "number": "",
+      "condition": "Near Mint",
+      "price": 18.0,
+      "quantity": 1,
+      "image": "images/0000.jpg",
+      "imageFull": "images/full/0000.jpg",
+      "dateAdded": "2026-12-30",
       "notes": "",
       "tags": [],
       "listingUrl": ""
@@ -914,16 +944,16 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjEzNDgzNzUyMQ=="
     },
     {
-      "id": "0308",
+      "id": "0266",
       "name": "Shining Rayquaza",
       "set": "Shining Legends",
       "number": "",
       "condition": "Light Played",
       "price": 130.0,
       "quantity": 1,
-      "image": "images/0308.jpg",
-      "imageFull": "images/full/0308.jpg",
-      "dateAdded": "2026-12-08",
+      "image": "images/0266.jpg",
+      "imageFull": "images/full/0266.jpg",
+      "dateAdded": "2026-12-30",
       "notes": "",
       "tags": [
         "Legendary Dragon"
