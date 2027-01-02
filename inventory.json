@@ -1,14 +1,29 @@
 {
-  "lastUpdated": "2026-12-31T19:04",
-  "totalCards": 297,
-  "totalValue": 17841.0,
+  "lastUpdated": "2027-01-01T19:02",
+  "totalCards": 303,
+  "totalValue": 18034.0,
   "cards": [
+    {
+      "id": "0503",
+      "name": "Floette",
+      "set": "Cosmic Eclipse 151/236",
+      "number": "Reverse Holofoil",
+      "condition": "Near Mint",
+      "price": 26.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2027-01-01",
+      "notes": "",
+      "tags": [],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjgyNTk5OTk0NQ=="
+    },
     {
       "id": "0224",
       "name": "Brock's Hitmonchan",
       "set": "Pokemon VS 002/141 1st Edition (Japanese)",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 86.0,
       "quantity": 1,
       "image": "images/0224.jpg",
@@ -16,14 +31,14 @@
       "dateAdded": "2026-12-30",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjgyMTc3MjI1Ng=="
     },
     {
       "id": "0248",
       "name": "Eevee",
       "set": "pop series 3",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 44.0,
       "quantity": 1,
       "image": "images/0248.jpg",
@@ -31,14 +46,14 @@
       "dateAdded": "2026-12-18",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjgyMTc1OTY0NQ=="
     },
     {
       "id": "0000",
       "name": "Pokepeace Sweet Dreams Blind Box",
-      "set": "",
+      "set": "Pokemon",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "New",
       "price": 18.0,
       "quantity": 1,
       "image": "images/0000.jpg",
@@ -46,14 +61,14 @@
       "dateAdded": "2026-12-30",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjgxOTY0OTEwMA=="
     },
     {
       "id": "0430",
       "name": "Ponyta",
       "set": "ex firered and leafgreen",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 30.0,
       "quantity": 1,
       "image": "images/0430.jpg",
@@ -61,44 +76,48 @@
       "dateAdded": "2026-12-21",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc4NzQ2NTYzNg=="
     },
     {
       "id": "0235",
       "name": "Ledyba",
       "set": "southern islands",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 60.0,
       "quantity": 1,
       "image": "images/0235.jpg",
       "imageFull": "images/full/0235.jpg",
       "dateAdded": "2026-12-18",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc4NzQ0MzQyNw=="
     },
     {
       "id": "0374",
       "name": "Dedenne",
       "set": "sm forbidden light",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 35.0,
       "quantity": 1,
       "image": "images/0374.jpg",
       "imageFull": "images/full/0374.jpg",
       "dateAdded": "2026-12-21",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "RC10/RC32"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc4NzQ0MTExNQ=="
     },
     {
       "id": "0223",
       "name": "Sylveon",
       "set": "deck exclusives",
       "number": "72/111 (Cracked Ice Holo)",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 92.0,
       "quantity": 1,
       "image": "images/0223.jpg",
@@ -106,29 +125,31 @@
       "dateAdded": "2026-12-28",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc3NDQxNTA5Ng=="
     },
     {
       "id": "0434",
       "name": "Luxray GL LV.X",
       "set": "world championship decks",
       "number": "2009 (Stephen Silvestro)",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 18.0,
       "quantity": 1,
       "image": "images/0434.jpg",
       "imageFull": "images/full/0434.jpg",
       "dateAdded": "2026-12-09",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Classic Collection"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc3NDQxMjkyMQ=="
     },
     {
       "id": "0354",
       "name": "Deoxys (Delta Species",
       "set": "ex holon phantoms",
       "number": "Normal Forme)",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 104.0,
       "quantity": 1,
       "image": "images/0354.jpg",
@@ -136,14 +157,14 @@
       "dateAdded": "2026-12-18",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc3NDQxMDM1Mw=="
     },
     {
       "id": "0309",
       "name": "Bonsly",
       "set": "diamond and pearl",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 16.0,
       "quantity": 1,
       "image": "images/0309.jpg",
@@ -151,7 +172,7 @@
       "dateAdded": "2026-06-04",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc3NDQwNzU3Mg=="
     },
     {
       "id": "0465",
@@ -165,15 +186,19 @@
       "imageFull": "images/full/0465.jpg",
       "dateAdded": "2026-12-14",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Japanese Exclusive",
+        "Vending Series",
+        "Naoyo Kimura"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc1NDQyODU1MA=="
     },
     {
       "id": "0466",
       "name": "Shaymin LV.X",
       "set": "Diamond and Pearl Promos",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 45.0,
       "quantity": 1,
       "image": "images/0466.jpg",
@@ -181,22 +206,26 @@
       "dateAdded": "2026-12-14",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc1NDI5NzgyMA=="
     },
     {
       "id": "0435",
       "name": "Moltres",
       "set": "Fossil",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 55.0,
       "quantity": 1,
       "image": "images/0435.jpg",
       "imageFull": "images/full/0435.jpg",
       "dateAdded": "2026-12-13",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Legendary Bird",
+        "Mitsuhiro Arita",
+        "Vintage"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6Mjc1NDI3MTM1Nw=="
     },
     {
       "id": "0270",
@@ -210,15 +239,17 @@
       "imageFull": "images/full/0270.jpg",
       "dateAdded": "2026-11-27",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcyOTA4NDcwMA=="
     },
     {
       "id": "0423",
       "name": "M Houndoom EX (Full Art)",
       "set": "xy breakthrough",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 63.0,
       "quantity": 1,
       "image": "images/0423.jpg",
@@ -226,7 +257,7 @@
       "dateAdded": "2026-12-08",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcyOTA4Mjk4Mg=="
     },
     {
       "id": "0269",
@@ -240,88 +271,108 @@
       "imageFull": "images/full/0269.jpg",
       "dateAdded": "2026-12-08",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcyOTA3OTg5MQ=="
     },
     {
       "id": "0219",
       "name": "Vaporeon",
       "set": "POP Series 3",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 29.0,
       "quantity": 1,
       "image": "images/0219.jpg",
       "imageFull": "images/full/0219.jpg",
       "dateAdded": "2026-12-28",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Eeveelution",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNzg0MDc5Mg=="
     },
     {
       "id": "0245",
       "name": "Blaine's Typhlosion",
-      "set": "",
+      "set": "Pokemon VS",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 140.0,
       "quantity": 1,
       "image": "images/0245.jpg",
       "imageFull": "images/full/0245.jpg",
       "dateAdded": "2026-11-19",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Japanese Exclusive",
+        "Kimiya Masago",
+        "Pokemon VS",
+        "VS Series"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNTAwNDg3MA=="
     },
     {
       "id": "0275",
       "name": "Reshiram (Full Art Promo)",
       "set": "xy promos",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 52.0,
       "quantity": 1,
       "image": "images/0275.jpg",
       "imageFull": "images/full/0275.jpg",
       "dateAdded": "2026-11-27",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNDgyNzk0OQ=="
     },
     {
       "id": "0210",
       "name": "Pichu",
       "set": "burger king promos",
       "number": "45/106 [Platinum]",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 52.0,
       "quantity": 1,
       "image": "images/0210.jpg",
       "imageFull": "images/full/0210.jpg",
       "dateAdded": "2026-12-06",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNDgyNTg3NA=="
     },
     {
       "id": "0240",
       "name": "Janine's Shuckle",
-      "set": "",
+      "set": "pokemon vs",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 230.0,
       "quantity": 1,
       "image": "images/0240.jpg",
       "imageFull": "images/full/0240.jpg",
       "dateAdded": "2026-11-28",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Cute",
+        "Japanese Exclusive",
+        "Tomakazu Komiya",
+        "Pokemon VS",
+        "VS Series"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxNDgyMzYzMg=="
     },
     {
       "id": "0237",
       "name": "Grimer",
-      "set": "",
+      "set": "Vending Machine Series 2 (Red)",
       "number": "",
       "condition": "Near Mint",
       "price": 46.0,
@@ -330,13 +381,23 @@
       "imageFull": "images/full/0237.jpg",
       "dateAdded": "2026-11-28",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "No. 088",
+        "Shin-ichi Yoshida",
+        "Vending Series",
+        "Japanese Exlcusive",
+        "Series 2",
+        "Red",
+        "Japanese",
+        "Vintage",
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxMTYzNjgzMw=="
     },
     {
       "id": "0236",
       "name": "Wigglytuff",
-      "set": "",
+      "set": "Japanese Vending Machine Series 1 (Blue)",
       "number": "",
       "condition": "Near Mint",
       "price": 92.0,
@@ -345,75 +406,104 @@
       "imageFull": "images/full/0236.jpg",
       "dateAdded": "2026-12-05",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "No. 120",
+        "Vintage",
+        "Japanese Vending Machine Series 1 (Blue)",
+        "Japanese Exclusive",
+        "Cute",
+        "Atsuko Nishida",
+        "Vending Series"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxMTYzMTg1Mg=="
     },
     {
       "id": "0241",
       "name": "Jasmine's Magneton",
-      "set": "",
+      "set": "Pokemon VS",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 60.0,
       "quantity": 1,
       "image": "images/0241.jpg",
       "imageFull": "images/full/0241.jpg",
       "dateAdded": "2026-12-04",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Yukiko Baba",
+        "Japanese Exlusive",
+        "Vintage",
+        "Jasmine",
+        "Pokemon VS",
+        "Japanese",
+        "Gym Leader",
+        "Johto",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxMTU3NjAzNw=="
     },
     {
       "id": "0396",
       "name": "Jirachi XY67",
-      "set": "",
+      "set": "XY Promos",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 37.0,
       "quantity": 1,
       "image": "images/0396.jpg",
       "imageFull": "images/full/0396.jpg",
       "dateAdded": "2026-12-04",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Sui",
+        "XY Promo",
+        "Black Star Promo",
+        "Cute"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxMTU3MTI4Mw=="
     },
     {
       "id": "0398",
       "name": "Jirachi Prism Star",
-      "set": "",
+      "set": "Celestial Storm",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 45.0,
       "quantity": 1,
       "image": "images/0398.jpg",
       "imageFull": "images/full/0398.jpg",
       "dateAdded": "2026-12-04",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Jirachi ◇ Prism Star",
+        "Cute",
+        "Kouki Saitou"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcxMTU0MjY1OA=="
     },
     {
       "id": "0381",
       "name": "Pachirisu",
       "set": "burger king promos",
       "number": "35/130 [Diamond & Pearl]",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 11.0,
       "quantity": 1,
       "image": "images/0381.jpg",
       "imageFull": "images/full/0381.jpg",
       "dateAdded": "2026-12-03",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjcwNzQ1NzQ4MA=="
     },
     {
       "id": "0342",
       "name": "Bulbasaur",
       "set": "EX FireRed & LeafGreen",
       "number": "054/112",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 13.0,
       "quantity": 1,
       "image": "images/0342.jpg",
@@ -421,7 +511,7 @@
       "dateAdded": "2026-12-17",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY4NjEwODY5MQ=="
     },
     {
       "id": "0333",
@@ -435,15 +525,17 @@
       "imageFull": "images/full/0333.jpg",
       "dateAdded": "2026-11-29",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Toshinao Aoki"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY3Nzc3NzM3Ng=="
     },
     {
       "id": "0260",
       "name": "Typhlosion ex",
       "set": "EX Sandstorm",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Moderately Played",
       "price": 230.0,
       "quantity": 1,
       "image": "images/0260.jpg",
@@ -451,14 +543,14 @@
       "dateAdded": "2026-11-27",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY2MzA5NTM2Ng=="
     },
     {
       "id": "0276",
       "name": "Hungry Snorlax",
       "set": "Japanese Promo",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 400.0,
       "quantity": 1,
       "image": "images/0276.jpg",
@@ -466,14 +558,14 @@
       "dateAdded": "2026-07-18",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY2MzA4NTU4OQ=="
     },
     {
       "id": "0244",
       "name": "Sabrina's Xatu",
       "set": "Pokemon VS",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 40.0,
       "quantity": 1,
       "image": "images/0244.jpg",
@@ -481,67 +573,91 @@
       "dateAdded": "2026-11-27",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY2MzA4MjQ1OQ=="
     },
     {
       "id": "0238",
       "name": "Staryu",
-      "set": "",
+      "set": "Vending Machine cards Series 3 (Green)",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 34.0,
       "quantity": 1,
       "image": "images/0238.jpg",
       "imageFull": "images/full/0238.jpg",
       "dateAdded": "2026-08-11",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "No. 120",
+        "Vintage Japanese",
+        "Vending Machine cards Series 3 (Green)",
+        "Japanese Exclusive",
+        "Cute",
+        "Miki Tanaka"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjY0Mjc3Njk1NA=="
     },
     {
       "id": "0348",
       "name": "Wigglytuff",
-      "set": "",
+      "set": "EX Crystal Guardians",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 28.0,
       "quantity": 1,
       "image": "images/0348.jpg",
       "imageFull": "images/full/0348.jpg",
       "dateAdded": "2026-11-24",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Mitsuhiro Arita",
+        "Stage 1",
+        "Vintage"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjYzNjkwNzI3Mw=="
     },
     {
       "id": "0242",
       "name": "Karen's Magmar",
-      "set": "",
+      "set": "Pokemon VS",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 42.0,
       "quantity": 1,
       "image": "images/0242.jpg",
       "imageFull": "images/full/0242.jpg",
       "dateAdded": "2026-08-16",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Hajime Kusajima",
+        "Basic Fire",
+        "Karen's",
+        "Gym Leader",
+        "Vintage Japanese",
+        "1st Edition",
+        "Japanese Exclusive"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjYzNjg4NTE1Mw=="
     },
     {
       "id": "0277",
       "name": "Pikachu",
       "set": "Pokemon Center 20th Anniversary",
       "number": "224/SM-P",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 350.0,
       "quantity": 1,
       "image": "images/0277.jpg",
       "imageFull": "images/full/0277.jpg",
       "dateAdded": "2026-10-30",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Pikachu 224/SM-P",
+        "Japanese",
+        "Pokemon Center 20th Anniversary promo",
+        "Kagemaru Himeno"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjYxNzk5NzI3NQ=="
     },
     {
       "id": "0300",
@@ -549,36 +665,38 @@
       "set": "53/83 (Toys R Us Promo)",
       "number": "",
       "condition": "Near Mint",
-      "price": 50.0,
+      "price": 65.0,
       "quantity": 1,
       "image": "images/0300.jpg",
       "imageFull": "images/full/0300.jpg",
       "dateAdded": "2026-12-31",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Promo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjU3MjQzNzM1MQ=="
     },
     {
       "id": "0228",
       "name": "Ursaring (Prime)",
       "set": "unleashed",
       "number": "",
-      "condition": "Near Mint",
-      "price": 80.0,
+      "condition": "Light Played",
+      "price": 75.0,
       "quantity": 1,
       "image": "images/0228.jpg",
       "imageFull": "images/full/0228.jpg",
       "dateAdded": "2026-08-13",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjU1NzU2NDE5Nw=="
     },
     {
       "id": "0254",
       "name": "Buneary",
       "set": "POP Series 6",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 30.0,
       "quantity": 1,
       "image": "images/0254.jpg",
@@ -586,22 +704,24 @@
       "dateAdded": "2026-07-23",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjUxNzA5NjAyNA=="
     },
     {
       "id": "2019",
       "name": "Pokemon Sun & Moon Cosmic Eclipse Charizard/Braixen Gx Cosmic Eclipse-Secret-Fa PSA MINT 9",
-      "set": "",
+      "set": "PSA",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Graded",
       "price": 250.0,
       "quantity": 1,
       "image": "images/2019.jpg",
       "imageFull": "images/full/2019.jpg",
       "dateAdded": "2026-10-23",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "PSA MINT 9"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjQ3OTY5OTU0Mw=="
     },
     {
       "id": "0440",
@@ -609,14 +729,19 @@
       "set": "ME: Mega Evolution Promo",
       "number": "053",
       "condition": "Near Mint",
-      "price": 8.0,
+      "price": 6.0,
       "quantity": 1,
       "image": "images/0440.jpg",
       "imageFull": "images/full/0440.jpg",
       "dateAdded": "2026-08-31",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "053",
+        "Promo",
+        "Cute",
+        "Stamp"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjI0MDY3NDc0MQ=="
     },
     {
       "id": "0452",
@@ -624,14 +749,17 @@
       "set": "SV06: Twilight Masquerade",
       "number": "176/167",
       "condition": "Near Mint",
-      "price": 8.0,
+      "price": 6.0,
       "quantity": 1,
       "image": "images/0452.jpg",
       "imageFull": "images/full/0452.jpg",
       "dateAdded": "2026-08-31",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Cute",
+        "Fujimoto Gold"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjI0MDYzMjQzMg=="
     },
     {
       "id": "0456",
@@ -645,8 +773,12 @@
       "imageFull": "images/full/0456.jpg",
       "dateAdded": "2026-09-01",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Tag Team",
+        "Foreign",
+        "Italian"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjI0MDU4MjI0Ng=="
     },
     {
       "id": "0380",
@@ -660,83 +792,111 @@
       "imageFull": "images/full/0380.jpg",
       "dateAdded": "2026-12-05",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Shimaris Yukichi",
+        "Cute",
+        "Cameo",
+        "Home",
+        "Dolls"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjIxODg4MDA0OA=="
     },
     {
       "id": "0251",
       "name": "Pikachu",
       "set": "pop series 9",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 23.0,
       "quantity": 1,
       "image": "images/0251.jpg",
       "imageFull": "images/full/0251.jpg",
       "dateAdded": "2026-12-30",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "Cute",
+        "Midori Harada",
+        "Vintage"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjIwMzc0MTQwMw=="
     },
     {
       "id": "0226",
       "name": "Meganium (Prime)",
       "set": "HeartGold SoulSilver",
       "number": "",
-      "condition": "Near Mint",
-      "price": 65.0,
+      "condition": "Light Played",
+      "price": 55.0,
       "quantity": 1,
       "image": "images/0226.jpg",
       "imageFull": "images/full/0226.jpg",
       "dateAdded": "2026-12-02",
       "notes": "",
       "tags": [],
-      "listingUrl": ""
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjIwMzczMTA5OQ=="
     },
     {
       "id": "0733",
       "name": "Chikorita",
       "set": "Generations: Radiant Collection",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 17.0,
       "quantity": 1,
       "image": "images/0733.jpg",
       "imageFull": "images/full/0733.jpg",
       "dateAdded": "2026-12-15",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "RC1/RC32",
+        "Cute",
+        "Multiple Pokemon",
+        "Pikachu Cameo"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4OTkyOTc2OA=="
     },
     {
       "id": "0728",
       "name": "Cinccino",
       "set": "Legendary Treasures: Radiant Collection",
       "number": "",
-      "condition": "Near Mint",
-      "price": 19.0,
+      "condition": "Light Played",
+      "price": 20.0,
       "quantity": 1,
       "image": "images/0728.jpg",
       "imageFull": "images/full/0728.jpg",
       "dateAdded": "2026-11-11",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "RC19/RC25",
+        "Cute",
+        "Hearts",
+        "Dessert",
+        "Treat",
+        "Candy"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4OTkyMzg0Nw=="
     },
     {
       "id": "0722",
       "name": "Raichu",
       "set": "Generations: Radiant Collection",
       "number": "",
-      "condition": "Near Mint",
+      "condition": "Light Played",
       "price": 20.0,
       "quantity": 1,
       "image": "images/0722.jpg",
       "imageFull": "images/full/0722.jpg",
       "dateAdded": "2026-08-19",
       "notes": "",
-      "tags": [],
-      "listingUrl": ""
+      "tags": [
+        "RC9/RC32",
+        "Cute",
+        "Flowers",
+        "Floral",
+        "Charms"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjE4OTkxNjMxOA=="
     },
     {
       "id": "0218",
@@ -845,7 +1005,7 @@
       "set": "17/113 (Build-A-Bear Workshop Exclusive)",
       "number": "",
       "condition": "New",
-      "price": 64.0,
+      "price": 95.0,
       "quantity": 1,
       "image": "images/0908.jpg",
       "imageFull": "images/full/0908.jpg",
@@ -1002,7 +1162,7 @@
       "set": "Supreme Victors",
       "number": "",
       "condition": "Light Played",
-      "price": 33.0,
+      "price": 30.0,
       "quantity": 1,
       "image": "images/0500.jpg",
       "imageFull": "images/full/0500.jpg",
@@ -1347,8 +1507,8 @@
       "name": "Espeon & Deoxys GX",
       "set": "SM Promos",
       "number": "SM240",
-      "condition": "Near Mint",
-      "price": 130.0,
+      "condition": "Light Played",
+      "price": 100.0,
       "quantity": 1,
       "image": "images/0271.jpg",
       "imageFull": "images/full/0271.jpg",
@@ -1797,6 +1957,50 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODEwNDQ1NQ=="
     },
     {
+      "id": "0910",
+      "name": "Pikachu Berkemeja Batik 101/SV-P Green",
+      "set": "Indonesia Journey Promo",
+      "number": "",
+      "condition": "New",
+      "price": 45.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2027-01-01",
+      "notes": "",
+      "tags": [
+        "Indonesia Journey Promo",
+        "Cute",
+        "Indonesian Exclusive",
+        "Stamped",
+        "Stamp",
+        "Sealed"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAzNTc2Ng=="
+    },
+    {
+      "id": "0912",
+      "name": "Pikachu Berkemeja Batik 155/SV-P Blue",
+      "set": "Indonesia Journey Promo",
+      "number": "",
+      "condition": "New",
+      "price": 45.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2027-01-01",
+      "notes": "",
+      "tags": [
+        "Indonesia Journey Promo",
+        "Cute",
+        "Indonesian Exclusive",
+        "Stamped",
+        "Stamp",
+        "Sealed"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAzMjUyMg=="
+    },
+    {
       "id": "0911",
       "name": "Pikachu Berkemeja Batik 190/SV-P Pink",
       "set": "Indonesia Journey Promo",
@@ -1817,6 +2021,28 @@
         "Sealed"
       ],
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAyOTgyOA=="
+    },
+    {
+      "id": "0913",
+      "name": "Pikachu Berkemeja Batik 154/SV-P Purple",
+      "set": "Indonesia Journey Promo",
+      "number": "",
+      "condition": "New",
+      "price": 45.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2027-01-01",
+      "notes": "",
+      "tags": [
+        "Indonesia Journey Promo",
+        "Cute",
+        "Indonesian Exclusive",
+        "Stamped",
+        "Stamp",
+        "Sealed"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTg5ODAyNjA2Mg=="
     },
     {
       "id": "0921",
@@ -2244,6 +2470,26 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTgyMDg3MDgwNQ=="
     },
     {
+      "id": "0502",
+      "name": "Cleffa",
+      "set": "Reverse Holo",
+      "number": "",
+      "condition": "Light Played",
+      "price": 34.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2027-01-01",
+      "notes": "",
+      "tags": [
+        "Shibuzoh",
+        "Cute",
+        "Pink",
+        "Super Pink Show"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTc5MjM0MjQ3Mw=="
+    },
+    {
       "id": "0391",
       "name": "Iono",
       "set": "SV02: Paldea Evolved",
@@ -2270,7 +2516,7 @@
       "set": "ME02: Phantasmal Flames",
       "number": "099/094",
       "condition": "Near Mint",
-      "price": 8.0,
+      "price": 6.0,
       "quantity": 1,
       "image": "images/0310.jpg",
       "imageFull": "images/full/0310.jpg",
@@ -3156,6 +3402,26 @@
       "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ4NTMzOTQ3NQ=="
     },
     {
+      "id": "0291",
+      "name": "Clefairy",
+      "set": "Vending Machine cards Series 1 (Blue)",
+      "number": "",
+      "condition": "Light Played",
+      "price": 87.0,
+      "quantity": 1,
+      "image": "",
+      "imageFull": "",
+      "dateAdded": "2027-01-01",
+      "notes": "",
+      "tags": [
+        "No. 035",
+        "Cute",
+        "Atsuko Nishida",
+        "Japanese Exclusive"
+      ],
+      "listingUrl": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTQ4NTMzOTQ2NA=="
+    },
+    {
       "id": "0292",
       "name": "Galarian Rapidash V (Alternate Full Art)",
       "set": "SWSH06: Chilling Reign",
@@ -3287,7 +3553,7 @@
       "set": "SWSH10: Astral Radiance Trainer Gallery",
       "number": "",
       "condition": "Light Played",
-      "price": 11.0,
+      "price": 10.0,
       "quantity": 1,
       "image": "images/0307.jpg",
       "imageFull": "images/full/0307.jpg",
@@ -3548,7 +3814,7 @@
       "set": "Generations: Radiant Collection",
       "number": "",
       "condition": "Light Played",
-      "price": 21.0,
+      "price": 16.0,
       "quantity": 1,
       "image": "images/0715.jpg",
       "imageFull": "images/full/0715.jpg",
@@ -3643,7 +3909,7 @@
       "set": "heartgold soulsilver",
       "number": "",
       "condition": "Light Played",
-      "price": 93.0,
+      "price": 90.0,
       "quantity": 1,
       "image": "images/0225.jpg",
       "imageFull": "images/full/0225.jpg",
@@ -4151,7 +4417,7 @@
       "set": "26/83 (Toys R Us)",
       "number": "",
       "condition": "New",
-      "price": 300.0,
+      "price": 280.0,
       "quantity": 1,
       "image": "images/0900.jpg",
       "imageFull": "images/full/0900.jpg",
@@ -4244,7 +4510,7 @@
       "set": "",
       "number": "",
       "condition": "Near Mint",
-      "price": 65.0,
+      "price": 60.0,
       "quantity": 1,
       "image": "images/0349.jpg",
       "imageFull": "images/full/0349.jpg",
@@ -4333,7 +4599,7 @@
       "set": "heartgold soulsilver",
       "number": "",
       "condition": "Light Played",
-      "price": 50.0,
+      "price": 42.0,
       "quantity": 1,
       "image": "images/0227.jpg",
       "imageFull": "images/full/0227.jpg",
@@ -4428,7 +4694,7 @@
       "set": "Platinum",
       "number": "",
       "condition": "Light Played",
-      "price": 130.0,
+      "price": 90.0,
       "quantity": 1,
       "image": "images/0458.jpg",
       "imageFull": "images/full/0458.jpg",
